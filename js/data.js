@@ -1,0 +1,65 @@
+/* Dados fictícios da TECHBOOK */
+const PRODUTOS = [
+  { id: 'introducao-programacao', titulo: 'Introdução à Programação', curto: 'Introdução à Programação', categoria: 'Software', icone: 'prog', nivel: 'Iniciante', paginas: 184, preco: 39.9, vendas: 940,
+    descricao: 'Lógica, algoritmos e fluxogramas para dar os primeiros passos em qualquer linguagem.',
+    longa: 'Este guia parte do zero: você aprende a pensar como um programador antes de escolher uma linguagem. Cada capítulo traz problemas do dia a dia resolvidos em pseudocódigo e em exemplos curtos, com exercícios para praticar.',
+    topicos: ['Variáveis, tipos de dados e operadores', 'Estruturas condicionais e de repetição', 'Funções e modularização', 'Fluxogramas e pseudocódigo', 'Depuração e boas práticas de escrita'] },
+  { id: 'python-do-zero-ao-avancado', titulo: 'Python do Zero ao Avançado', curto: 'Python do Zero ao Avançado', categoria: 'Software', icone: 'python', nivel: 'Intermediário', paginas: 312, preco: 59.9, vendas: 1280,
+    descricao: 'Da primeira linha de código a projetos com arquivos, APIs e automações.',
+    longa: 'Um curso completo em formato de livro: começa na sintaxe básica e chega à orientação a objetos, à manipulação de arquivos e ao consumo de APIs. Ao final você constrói três projetos práticos, entre eles um automatizador de tarefas.',
+    topicos: ['Sintaxe, listas, dicionários e laços', 'Funções, módulos e ambientes virtuais', 'Orientação a objetos', 'Leitura e escrita de arquivos CSV e JSON', 'Consumo de APIs e automação de tarefas'] },
+  { id: 'desenvolvimento-web', titulo: 'Desenvolvimento Web com HTML, CSS e JavaScript', curto: 'Web com HTML, CSS e JS', categoria: 'Software', icone: 'web', nivel: 'Iniciante', paginas: 268, preco: 54.9, vendas: 1105,
+    descricao: 'Construa páginas responsivas e interativas com as três linguagens da web.',
+    longa: 'Você monta um site completo passo a passo: estrutura com HTML semântico, visual com CSS moderno e comportamento com JavaScript. O livro termina com a publicação do projeto e um checklist de acessibilidade.',
+    topicos: ['HTML semântico e formulários', 'CSS com Flexbox e Grid', 'Layouts responsivos', 'JavaScript, DOM e eventos', 'Publicação e acessibilidade'] },
+  { id: 'banco-de-dados', titulo: 'Fundamentos de Banco de Dados', curto: 'Fundamentos de Banco de Dados', categoria: 'Software', icone: 'db', nivel: 'Intermediário', paginas: 226, preco: 49.9, vendas: 760,
+    descricao: 'Modelagem, SQL e normalização para organizar e consultar dados com segurança.',
+    longa: 'Explica como transformar um problema real em tabelas bem relacionadas e como consultá-las com SQL. Os exemplos usam o sistema de uma biblioteca escolar do início ao fim.',
+    topicos: ['Modelo entidade-relacionamento', 'Comandos SQL: SELECT, INSERT, UPDATE e DELETE', 'Joins e subconsultas', 'Normalização até a 3ª forma normal', 'Índices, transações e backup'] },
+  { id: 'linux-para-iniciantes', titulo: 'Linux para Iniciantes', curto: 'Linux para Iniciantes', categoria: 'Software', icone: 'linux', nivel: 'Iniciante', paginas: 198, preco: 34.9, vendas: 870,
+    descricao: 'Terminal, permissões e gerenciamento de pacotes sem mistério.',
+    longa: 'Um passeio guiado pelo sistema operacional mais usado em servidores. Você aprende a navegar pelo terminal, administrar usuários e instalar programas, com laboratórios para fazer em uma máquina virtual.',
+    topicos: ['Instalação em máquina virtual', 'Comandos essenciais de arquivos e diretórios', 'Usuários, grupos e permissões', 'Gerenciadores de pacotes', 'Introdução ao shell script'] },
+  { id: 'seguranca-da-informacao', titulo: 'Segurança da Informação', curto: 'Segurança da Informação', categoria: 'Software', icone: 'seg', nivel: 'Intermediário', paginas: 254, preco: 64.9, vendas: 990,
+    descricao: 'Princípios, ameaças e defesas para proteger dados, redes e pessoas.',
+    longa: 'Apresenta os pilares da segurança da informação e mostra como os ataques comuns acontecem, para que você aprenda a preveni-los. Inclui políticas de senha, criptografia básica e um modelo de plano de resposta a incidentes.',
+    topicos: ['Confidencialidade, integridade e disponibilidade', 'Engenharia social e phishing', 'Criptografia e hashes', 'Segurança em redes e em aplicações web', 'Boas práticas e resposta a incidentes'] },
+  { id: 'arquitetura-de-computadores', titulo: 'Arquitetura e Organização de Computadores', curto: 'Arquitetura de Computadores', categoria: 'Hardware', icone: 'cpu', nivel: 'Intermediário', paginas: 290, preco: 69.9, vendas: 640,
+    descricao: 'Como processador, memória e barramentos trabalham juntos por dentro da máquina.',
+    longa: 'Desmonta o computador em camadas, do transistor ao sistema operacional. Diagramas explicam o ciclo de busca e execução, a hierarquia de memória e o papel de cada barramento.',
+    topicos: ['Sistemas de numeração e lógica digital', 'Ciclo de instrução da CPU', 'Hierarquia de memória e cache', 'Barramentos e entrada e saída', 'Pipeline e arquiteturas modernas'] },
+  { id: 'montagem-e-manutencao', titulo: 'Montagem e Manutenção de Computadores', curto: 'Montagem e Manutenção', categoria: 'Hardware', icone: 'pc', nivel: 'Iniciante', paginas: 210, preco: 44.9, vendas: 910,
+    descricao: 'Monte, configure e conserve um computador completo com segurança.',
+    longa: 'Guia ilustrado para montar um PC do zero. Cobre desde a escolha de peças compatíveis até a limpeza preventiva e a instalação do sistema operacional.',
+    topicos: ['Ferramentas e cuidados com eletricidade estática', 'Compatibilidade entre peças', 'Passo a passo da montagem', 'Configuração da BIOS/UEFI', 'Manutenção preventiva e limpeza'] },
+  { id: 'redes-de-computadores', titulo: 'Fundamentos de Redes de Computadores', curto: 'Redes de Computadores', categoria: 'Hardware', icone: 'rede', nivel: 'Intermediário', paginas: 276, preco: 59.9, vendas: 820,
+    descricao: 'Modelo OSI, endereçamento IP e a configuração de redes locais.',
+    longa: 'Do cabo ao navegador: entenda como os dados viajam entre dispositivos. Os capítulos práticos mostram como planejar sub-redes e configurar roteadores e switches.',
+    topicos: ['Modelos OSI e TCP/IP', 'Endereçamento IPv4, IPv6 e sub-redes', 'Switches, roteadores e Wi-Fi', 'DNS, DHCP e HTTP', 'Cabeamento e montagem de uma rede local'] },
+  { id: 'componentes-e-perifericos', titulo: 'Componentes e Periféricos', curto: 'Componentes e Periféricos', categoria: 'Hardware', icone: 'perif', nivel: 'Iniciante', paginas: 160, preco: 29.9, vendas: 530,
+    descricao: 'Conheça placas, discos, monitores e periféricos e saiba escolher cada um.',
+    longa: 'Um catálogo comentado do que existe dentro e ao redor do computador. Para cada item você vê como funciona, quais especificações importam e como comparar modelos.',
+    topicos: ['Placa-mãe, processador e memória RAM', 'SSD, HD e armazenamento', 'Placas de vídeo e fontes de alimentação', 'Monitores, teclados e mouses', 'Impressoras e dispositivos de entrada e saída'] },
+  { id: 'eletronica-basica', titulo: 'Eletrônica Básica para TI', curto: 'Eletrônica Básica para TI', categoria: 'Hardware', icone: 'eletro', nivel: 'Iniciante', paginas: 192, preco: 42.9, vendas: 480,
+    descricao: 'Tensão, corrente e circuitos simples para entender o hardware por dentro.',
+    longa: 'Apresenta os fundamentos da eletricidade aplicados à informática. Você aprende a ler esquemas, usar o multímetro e montar pequenos circuitos de teste.',
+    topicos: ['Tensão, corrente, resistência e Lei de Ohm', 'Resistores, capacitores e diodos', 'Transistores como chaves', 'Leitura de esquemas', 'Uso do multímetro e da protoboard'] },
+  { id: 'diagnostico-de-hardware', titulo: 'Diagnóstico e Solução de Problemas de Hardware', curto: 'Diagnóstico de Hardware', categoria: 'Hardware', icone: 'diag', nivel: 'Avançado', paginas: 238, preco: 74.9, vendas: 590,
+    descricao: 'Método passo a passo para encontrar e resolver falhas em computadores.',
+    longa: 'Ensina a investigar defeitos com o raciocínio de um técnico: observar, isolar e testar. Reúne casos reais de computadores que não ligam, travam ou superaquecem, com a solução de cada um.',
+    topicos: ['Metodologia de diagnóstico', 'Códigos de bipes e POST', 'Falhas de memória, disco e fonte', 'Superaquecimento e pasta térmica', 'Testes com software e ferramentas de bancada'] }
+];
+
+const CATEGORIAS = {
+  Software: { slug: 'software', desc: 'Lógica, linguagens, bancos de dados, sistemas e segurança: tudo o que dá vida às máquinas.',
+    icone: '<path d="m8 8-5 4 5 4M16 8l5 4-5 4M14 5l-4 14"/>' },
+  Hardware: { slug: 'hardware', desc: 'Arquitetura, montagem, redes, componentes e eletrônica: o que existe de físico por trás da tela.',
+    icone: '<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>' }
+};
+
+const BENEFICIOS = [
+  { t: 'Acesso imediato', d: 'O link de download chega assim que a compra é confirmada.', i: '<path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/>' },
+  { t: 'Leitura em qualquer tela', d: 'PDF e EPUB que se adaptam ao celular, ao tablet e ao computador.', i: '<rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/>' },
+  { t: 'Atualizações gratuitas', d: 'Novas edições dos seus e-books chegam sem custo adicional.', i: '<path d="M20 12a8 8 0 1 1-2.5-5.8M20 4v5h-5"/>' },
+  { t: 'Exercícios com gabarito', d: 'Todo capítulo termina com atividades e respostas comentadas.', i: '<path d="m5 12 5 5 9-10"/>' }
+];
